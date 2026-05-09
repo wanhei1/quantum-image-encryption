@@ -1,0 +1,6 @@
+cryptography
+opencv-python
+matplotlib==3.5.1
+numpy==1.26.3
+./SDK/wuyue_machine_learning-1.0.9-py3-none-any.whl
+./SDK/wuyue-0.5-py3-none-any.whl

@@ -1,0 +1,50 @@
+{
+  "reconstruction_quality": {
+    "psnr": 28.51547337662721,
+    "ssim": 0.9268127395220773
+  },
+  "qnn_preprocessing": {
+    "psnr_vs_original": 28.51547337662721,
+    "ssim_vs_original": 0.9268127395220773,
+    "confusion_metrics": {
+      "average_pixel_change": 0.09715985067529617,
+      "correlation_reduction": NaN,
+      "entropy_increase": 0.4898814778844107,
+      "quantum_fidelity": 0.9028401493247038
+    }
+  },
+  "security_metrics": {
+    "attack_resistance": {
+      "total_blocks": 256,
+      "lost_blocks": 128,
+      "remaining_blocks": 128,
+      "survival_rate": 0.5,
+      "estimated_recovery": "Partial"
+    },
+    "quantum_key_length": 32,
+    "encryption_blocks": 256
+  },
+  "system_metadata": {
+    "original_shape": [
+      256,
+      256,
+      3
+    ],
+    "preprocessed_shape": [
+      256,
+      256,
+      3
+    ],
+    "num_blocks": 256,
+    "block_size": 16,
+    "n_qubits": 4,
+    "n_layers": 2,
+    "confusion_strength": 0.3,
+    "timestamp": "2025-07-31T22:57:43.664474"
+  },
+  "qnn_configuration": {
+    "n_qubits": 4,
+    "n_layers": 2,
+    "confusion_strength": 0.3
+  }
+}

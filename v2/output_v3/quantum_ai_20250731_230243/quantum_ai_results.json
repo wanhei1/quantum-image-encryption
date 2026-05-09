@@ -1,0 +1,37 @@
+{
+  "reconstruction": {
+    "psnr": 29.95722102374838,
+    "ssim": 0.5667820096864743
+  },
+  "semantic_analysis": {
+    "avg_semantic_weight": 0.5157527194172273,
+    "semantic_variance": 0.0005942583250561217,
+    "feature_dimension": 6
+  },
+  "confusion_analysis": {
+    "confusion_psnr": 29.95722102374838,
+    "confusion_ssim": 0.5667820096864743,
+    "avg_confusion_strength": 0.4332179903135257
+  },
+  "security_analysis": {
+    "anomaly_count": 0,
+    "anomaly_accuracy": 0.0,
+    "avg_confidence": 0.0,
+    "total_blocks_analyzed": 256
+  },
+  "evolution_analysis": {
+    "strategy_diversity": 3,
+    "avg_key_length": 255.484375,
+    "avg_evolution_reward": 0.14961505284008736,
+    "total_evolved_configs": 256
+  },
+  "system_config": {
+    "n_qubits": 6,
+    "n_layers": 2,
+    "block_size": 16,
+    "semantic_training": true,
+    "evolution_enabled": true,
+    "anomaly_detection": true
+  },
+  "output_dir": "output_v3\\quantum_ai_20250731_230243"
+}

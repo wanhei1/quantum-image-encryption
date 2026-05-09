@@ -1,0 +1,114 @@
+{
+  "analysis_time": "2025-07-31T23:12:31.297841",
+  "v2_results": {
+    "reconstruction_quality": {
+      "psnr": 28.51547337662721,
+      "ssim": 0.9268127395220773
+    },
+    "qnn_preprocessing": {
+      "psnr_vs_original": 28.51547337662721,
+      "ssim_vs_original": 0.9268127395220773,
+      "confusion_metrics": {
+        "average_pixel_change": 0.09715985067529617,
+        "correlation_reduction": NaN,
+        "entropy_increase": 0.4898814778844107,
+        "quantum_fidelity": 0.9028401493247038
+      }
+    },
+    "security_metrics": {
+      "attack_resistance": {
+        "total_blocks": 256,
+        "lost_blocks": 128,
+        "remaining_blocks": 128,
+        "survival_rate": 0.5,
+        "estimated_recovery": "Partial"
+      },
+      "quantum_key_length": 32,
+      "encryption_blocks": 256
+    },
+    "system_metadata": {
+      "original_shape": [
+        256,
+        256,
+        3
+      ],
+      "preprocessed_shape": [
+        256,
+        256,
+        3
+      ],
+      "num_blocks": 256,
+      "block_size": 16,
+      "n_qubits": 4,
+      "n_layers": 2,
+      "confusion_strength": 0.3,
+      "timestamp": "2025-07-31T22:57:43.664474"
+    },
+    "qnn_configuration": {
+      "n_qubits": 4,
+      "n_layers": 2,
+      "confusion_strength": 0.3
+    },
+    "version": "v2.0",
+    "timestamp": "qnn_20250731_225739"
+  },
+  "v3_results": {
+    "reconstruction": {
+      "psnr": 29.95722102374838,
+      "ssim": 0.5667820096864743
+    },
+    "semantic_analysis": {
+      "avg_semantic_weight": 0.5157527194172273,
+      "semantic_variance": 0.0005942583250561217,
+      "feature_dimension": 6
+    },
+    "confusion_analysis": {
+      "confusion_psnr": 29.95722102374838,
+      "confusion_ssim": 0.5667820096864743,
+      "avg_confusion_strength": 0.4332179903135257
+    },
+    "security_analysis": {
+      "anomaly_count": 0,
+      "anomaly_accuracy": 0.0,
+      "avg_confidence": 0.0,
+      "total_blocks_analyzed": 256
+    },
+    "evolution_analysis": {
+      "strategy_diversity": 3,
+      "avg_key_length": 255.484375,
+      "avg_evolution_reward": 0.14961505284008736,
+      "total_evolved_configs": 256
+    },
+    "system_config": {
+      "n_qubits": 6,
+      "n_layers": 2,
+      "block_size": 16,
+      "semantic_training": true,
+      "evolution_enabled": true,
+      "anomaly_detection": true
+    },
+    "output_dir": "output_v3\\quantum_ai_20250731_230243",
+    "version": "v3.0",
+    "timestamp": "quantum_ai_20250731_230243"
+  },
+  "performance_comparison": {
+    "psnr_v2": 28.51547337662721,
+    "psnr_v3": 29.95722102374838,
+    "psnr_improvement": 5.056018632686998,
+    "ssim_v2": 0.9268127395220773,
+    "ssim_v3": 0.5667820096864743,
+    "ssim_improvement": -38.846113619592394
+  },
+  "feature_upgrades": [
+    "量子语义感知特征提取",
+    "量子扰乱生成器",
+    "量子密钥进化",
+    "量子攻击检测",
+    "自适应安全策略"
+  ],
+  "summary": {
+    "architecture": "Upgraded from classical-quantum hybrid to full quantum AI loop",
+    "security": "Enhanced with quantum anomaly detection and key evolution",
+    "ai_capabilities": "Quantum semantic awareness and adaptive confusion generation"
+  }
+}
